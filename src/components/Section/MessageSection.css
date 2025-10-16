@@ -1,0 +1,83 @@
+
+.message-content {
+  color: #FAFAF8;               
+  min-height: 100dvh;            
+  overflow: hidden;             
+  display: flex;                 
+  justify-content: center;       
+  align-items: center;           
+  position: relative;            
+  z-index: 20;                   
+  background-color: #bac6d0;     
+}
+
+.msg-wrapper {
+  font-size: 3rem;               
+  font-weight: bold;            
+  text-transform: uppercase;    
+  line-height: 9vw;             
+  letter-spacing: -0.35vw;       
+  display: flex;               
+  flex-direction: column;       
+  justify-content: center;       
+  align-items: center;           
+}
+
+
+@media (min-width: 768px) {     
+  .msg-wrapper {
+    font-size: 6rem;            
+  }
+}
+
+@media (min-width: 1536px) {     
+  .msg-wrapper {
+    font-size: 8.5rem;          
+  }
+}
+
+h1:first-of-type {
+  max-width: 20rem;              
+  text-align: center;          
+  color: rgba(250, 234, 222, 0.0625); 
+}
+
+@media (min-width: 768px) {
+  h1:first-of-type {
+    max-width: 32rem;          
+  }
+}
+
+@media (min-width: 1536px) {
+  h1:first-of-type {
+    max-width: 56rem;          
+  }
+}
+
+h1:last-of-type {
+  max-width: 20rem;          
+  text-align: center;
+  color: rgba(250, 234, 222, 0.0625);
+}
+
+@media (min-width: 768px) {
+  h1:last-of-type {
+    max-width: 32rem;        
+  }
+}
+
+@media (min-width: 1536px) {
+  h1:last-of-type {
+    max-width: 72rem;          
+  }
+}
+
+p {
+  text-align: center;           
+  font-family: var(--paragraph, sans-serif); 
+}
+
+h1,
+h2 {
+  line-height: 1;                
+}

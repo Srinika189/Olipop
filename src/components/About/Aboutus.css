@@ -1,0 +1,159 @@
+/* 
+
+.one {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(150deg, rgb(216, 152, 144), rgb(199, 87, 87));
+}
+
+.one h1 {
+  font-size: 27vw;
+  font-family: Product Sans B;
+  color: #fff;
+}
+
+#can1{
+  position: absolute;
+  width: 20%;
+  z-index: 2;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+
+
+
+#lime1{
+  position: absolute;
+  width: 10%;
+  z-index: 3;
+  top: 5%;
+  right: 10%;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+#icecube1{
+  top: 10%;
+  left: 0%;
+  transform: rotate(60deg);
+  position: absolute;
+  width: 18%;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+#icecube2{
+  top: 35%;
+  left: 40%;
+  transform: rotate(-90deg);
+  position: absolute;
+  width: 12%;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+#icecube3 {
+  position: absolute;
+  width: 20%;
+  top: 10%;
+  right: 0%;
+}
+
+.two {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background: rgb(207, 246, 175);
+}
+
+.lft-two, .rght-two {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5vh;
+  width: 50%;
+  height: 100%;
+}
+
+.lft-two svg {
+  margin-top: 50vh;
+  width: 90%;
+  transform: rotateX(50deg);
+}
+
+.rght-two h1 {
+  color: #fff;
+  font-size: 5vw;
+}
+
+.rght-two p {
+  font-size: 1vw;
+  color: #fff;
+  width: 80%;
+}
+
+.three {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5vw;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(150deg, rgb(218, 162, 135), rgb(232, 173, 161));
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2vh;
+  width: 25vw;
+  height: 70vh;
+  margin-top: 10vh;
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.card h1 {
+  margin-top: 40vh;
+  font-size: 3vw;
+}
+
+.card button {
+  font-size: 1vw;
+  border-radius: 50px;
+  border: none;
+  color: #fff;
+  background-color: rgba(43, 86, 18, 0.381);
+  padding: 1vw 2vw;
+}
+
+#can2{
+  top: -15%;
+  position: absolute;
+  width: 60%;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+#can3 {
+  top: -15%;
+  position: absolute;
+  width: 85%;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+.lemon {
+  top: -30%;
+  position: absolute;
+  left: 50%;
+  width: 25vw;
+  transform: translate(-50%, 0%);
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+} */

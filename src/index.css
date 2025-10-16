@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Asset&family=Chango&family=Shrikhand&family=DynaPuff:wght@400;500;600;700&family=Montagu+Slab:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+
+.dynapuff {
+  font-family: 'DynaPuff', cursive;
+}
+.shrikhand {
+  font-family: 'Shrikhand', cursive;
+}
+.chango {
+  font-family: 'Chango', cursive;
+}
+.asset {
+  font-family: 'Asset', cursive;
+}
+.montaguslab {
+  font-family: 'Montagu Slab', serif;
+}
+
+@font-face {
+  font-family: 'Cossette Titre';
+  src: url('/src/assets/fonts/CossetteTitre.woff2') format('woff2'),
+       url('/src/assets/fonts/CossetteTitre.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.cossette {
+  font-family: 'Cossette Titre', cursive;
+}
